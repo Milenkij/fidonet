@@ -1,0 +1,9 @@
+.env
+nginx/certs/*.pem
+nginx/certs/*.key
+nginx/certs/*.crt
+wgcf-account.toml
+wgcf-profile.conf
+*.log
+
+.claude/
