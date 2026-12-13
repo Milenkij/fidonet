@@ -1,5 +1,11 @@
 # Fidonet — Ultimate Tunnel Stack
 
+## Shadowrocket: управляемые правила
+
+Состояние на 13 декабря 2026, выполненные проверки и ограничения описаны в
+[журнале Shadowrocket](docs/operations/2026-12-13-shadowrocket-routing-status.md).
+Приватный конфиг и URL хранятся вне Git в основной папке `.local/shadowrocket/`.
+
 Dockerized XRay + Nginx + Cloudflare CDN + WARP tunnel with two connection channels.
 
 ## Architecture
